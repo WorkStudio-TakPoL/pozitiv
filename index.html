@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Позитив, салон красоты в Киржаче (демо-версия сайта)</title>
-<meta name="description" content="Демо-версия сайта салона «Позитив»: цены по длине волос, запись онлайн, адрес и часы работы.">
+<title>Позитив, салон красоты в Киржаче</title>
+<meta name="description" content="Салон красоты «Позитив» в Киржаче: цены по длине волос, запись онлайн, адрес и часы работы.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://workstudio-takpol.github.io/pozitiv/">
 <meta property="og:title" content="Позитив, салон красоты в Киржаче">
-<meta property="og:description" content="Демо-версия сайта: цены по длине волос, запись онлайн, адрес и часы работы">
+<meta property="og:description" content="Цены по длине волос, запись онлайн, адрес и часы работы">
 <meta property="og:image" content="https://workstudio-takpol.github.io/pozitiv/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -28,11 +28,10 @@ body{background:var(--white);color:var(--ink);font:400 1.0625rem/1.5 Geo,system-
 a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 canvas{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .7s}canvas.on{opacity:1}
 h2{font:500 clamp(2.4rem,5.4vw,5.2rem)/1 Geo,sans-serif;letter-spacing:-.045em}
-.demo{background:var(--ink);color:#f4d9c4;font-size:.875rem;line-height:1.4;padding:8px var(--pad);text-align:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 24px;border-radius:12px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;text-align:center;transition:background-color .15s var(--e),transform .12s var(--e)}.btn:hover{background:#4a2715}.btn:active{transform:scale(.98)}
 .btn.q{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.q:hover{background:rgba(42,21,9,.1)}
 
-.hero{position:relative;min-height:calc(100svh - 36px);background:var(--or);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:auto 1fr;padding:0 var(--pad)}
+.hero{position:relative;min-height:100svh;background:var(--or);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:auto 1fr;padding:0 var(--pad)}
 .hero header{grid-column:1/-1;position:relative;z-index:3;display:flex;align-items:center;gap:28px;padding:16px 0}.hero header a{text-decoration:none;padding:12px 0;font-weight:500}.hero nav{display:flex;gap:28px;margin-right:auto}.hero nav a:hover{text-decoration:underline;text-underline-offset:.4em;text-decoration-thickness:2px}
 .fig{position:absolute;inset:0;z-index:0}
 .intro{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(8px,3vh,40px) 0 clamp(24px,5vh,52px);pointer-events:none}.intro>*{pointer-events:auto}
@@ -77,11 +76,9 @@ footer{background:var(--ink);color:#f4d9c4;font-size:.9375rem;padding:32px var(-
 @media(min-width:1001px) and (max-height:780px){.hero header{padding:4px 0}.intro{padding:4px 0 20px}.pickers{gap:12px}.cost{padding:0 0 20px}.cost h2{font-size:1.4rem;margin-bottom:6px}.cost li{padding:6px 0;font-size:1rem;line-height:1.35}.cost p{font-size:.875rem;line-height:1.35;margin:6px 0 12px}.cost .btn{padding:12px 18px}}
 @media(min-width:561px) and (max-width:1000px){.fig{height:min(112vw,max(600px,88svh));margin-top:-20vw}h1{font-size:17vw}}
 main{overflow-x:clip}
-@media(max-width:560px){.hero{min-height:calc(100svh - 56px)}}
 </style>
 </head>
-<body>
-<p class="demo">Демо-версия, это неофициальный сайт. Цены и часы взяты с Яндекс Карт</p>
+<body data-shot="3000">
 <main>
 <div class="hero" data-hero>
   <div class="fig" aria-hidden="true"><canvas id="head"></canvas></div>
@@ -97,7 +94,7 @@ main{overflow-x:clip}
     <h2 aria-live="polite" id="ct">Для длинных волос</h2>
     <ul id="cl"></ul>
     <p>Точную цену назовёт мастер: она зависит от&nbsp;густоты и&nbsp;исходного цвета</p>
-    <div class="act"><a class="btn" href="https://dikidi.ru/520153" target="_blank" rel="noopener">Записаться онлайн</a><a class="btn q" id="wa" href="https://wa.me/79049576773" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="act"><a data-main class="btn" href="https://dikidi.ru/520153" target="_blank" rel="noopener">Записаться онлайн</a><a class="btn q" id="wa" href="https://wa.me/79049576773" target="_blank" rel="noopener">WhatsApp</a></div>
   </div>
 </div>
 
@@ -129,7 +126,7 @@ main{overflow-x:clip}
   <div class="map" data-map="https://yandex.ru/map-widget/v1/?ll=38.875581%2C56.162023&mode=search&oid=87103924042&ol=biz&z=17"></div>
 </section>
 </main>
-<footer><p>Демо-сайт подготовил Арсений, чтобы показать, как может выглядеть сайт салона. Он не принадлежит «Позитиву» и скрыт от поисковиков</p></footer>
+<footer><p>Позитив, салон красоты в Киржаче</p></footer>
 <div class="bar" data-bar><a href="tel:+79049576773">Позвонить</a><a href="https://dikidi.ru/520153" target="_blank" rel="noopener">Записаться</a></div>
 <script defer src="assets/app.js"></script>
 </body>
